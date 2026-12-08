@@ -1,3 +1,4 @@
 build:
+  cmake: boards/shields/tkl4
   settings:
     board_root: .

@@ -33,4 +33,18 @@
             , <&gpio0 9  GPIO_ACTIVE_HIGH>
             , <&gpio1 11 GPIO_ACTIVE_HIGH>;
     };
+
+    indicator_leds {
+        compatible = "gpio-leds";
+
+        caps_lock_led: caps_lock {
+            gpios = <&gpio0 8 GPIO_ACTIVE_HIGH>;
+            label = "Caps Lock";
+        };
+
+        scroll_lock_led: scroll_lock {
+            gpios = <&gpio0 6 GPIO_ACTIVE_HIGH>;
+            label = "Scroll Lock";
+        };
+    };
 };
