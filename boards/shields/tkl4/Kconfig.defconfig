@@ -5,5 +5,8 @@ config ZMK_KEYBOARD_NAME
 
 config ZMK_HID_INDICATORS
     default y
+    
+config BT_GATT_ENFORCE_SUBSCRIPTION
+    default n
 
 endif
