@@ -21,3 +21,6 @@
 include:
   - board: nice_nano
     shield: tkl4
+
+  - board: nice_nano
+    shield: settings_reset
