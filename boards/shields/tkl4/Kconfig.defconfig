@@ -1,7 +1,7 @@
 if SHIELD_TKL4
 
 config ZMK_KEYBOARD_NAME
-    default "Synless Majestouch 2 TKL"
+    default "Majestouch 2 TKL BT"
 
 config ZMK_HID_INDICATORS
     default y
